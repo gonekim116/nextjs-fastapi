@@ -67,4 +67,4 @@ We’re always curious to see how the community builds on top of it and where it
 
 This project is maintained by [Vinta Software](https://www.vinta.com.br/) and is actively used in production systems we build for clients. Talk to our expert consultants — get a free technical review: contact@vinta.com.br.
 
-*Disclaimer: This project is not affiliated with Vercel.*
+*Disclaimer: This project is not affiliated with Vercel..*
